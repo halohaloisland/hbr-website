@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="page_title_nt">HBR理論研究所 - note</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css?v=7">
+</head>
+<body>
+    <!-- Dynamic Background -->
+    <div class="bg-dynamic">
+        <canvas id="space-canvas"></canvas>
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+        <div class="grid-overlay"></div>
+    </div>
+    
+    <div id="cursor-glow"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="scrolled">
+        <div class="nav-content">
+            <div class="logo">
+                <a href="index.html" style="display:flex; align-items:center; gap:0.75rem;">
+                    <span class="logo-mark"></span>
+                    <span data-i18n="nav_logo">HBR研究所</span>
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html#concept" data-i18n="nav_concept">理論体系</a></li>
+                <li><a href="index.html#research" data-i18n="nav_research">研究論文</a></li>
+                <li><a href="youtube.html" data-i18n="nav_youtube">YouTube</a></li>
+                <li><a href="note.html" data-i18n="nav_note" class="active" style="color:var(--text-primary);">note</a></li>
+            </ul>
+            <div class="lang-toggle">
+                <span class="lang-btn" data-lang="en">EN</span>
+                <span class="lang-sep">|</span>
+                <span class="lang-btn active" data-lang="ja">JP</span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero" style="min-height: 80vh; align-items: center;">
+        <div class="hero-inner fade-in-up" auto-center>
+            <div class="hero-badge" data-i18n="nt_badge">HBR Official Blog</div>
+            <h1 class="hero-title" data-i18n="nt_title">note Articles</h1>
+            <p class="hero-subtitle mb-4" data-i18n="nt_desc">思考のプロセス、最新の洞察、日々の研究記録などをnoteで発信しています。</p>
+            <div class="glass-card" style="margin-top: 3rem; text-align: center; border-style: dashed; padding: 4rem;">
+                <h3 style="font-size: 2rem; color: var(--text-secondary);" data-i18n="coming_soon">Coming Soon</h3>
+                <p style="margin-top: 1rem; color: var(--text-tertiary);" data-i18n="nt_prep">記事の準備を進めています。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Translation / Dynamic data -->
+    <script src="translations.js?v=2"></script>
+    <!-- Custom JS -->
+    <script src="script.js?v=7"></script>
+</body>
+</html>

@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="page_title">HBR理論研究所 - Hyperbrane Relativity</title>
+    <meta name="description" content="HBR理論研究所。宇宙を4次元ユークリッド空間における3次元ブレーンとして解き明かす「ハイパーブレーン相対性理論」の研究拠点。">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css?v=7">
+</head>
+<body>
+    <!-- Dynamic Background -->
+    <div class="bg-dynamic">
+        <canvas id="space-canvas"></canvas>
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+        <div class="glow-orb orb-3"></div>
+        <div class="grid-overlay"></div>
+    </div>
+
+    <!-- Mouse Trail Glow -->
+    <div id="cursor-glow"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-content">
+            <div class="logo">
+                <span class="logo-mark"></span>
+                <span data-i18n="nav_logo">HBR研究所</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html#concept" data-i18n="nav_concept">理論体系</a></li>
+                <li><a href="index.html#predictions" data-i18n="nav_predictions">観測予言</a></li>
+                <li><a href="index.html#research" data-i18n="nav_research">研究論文</a></li>
+                <li><a href="index.html#about" data-i18n="nav_about">著者</a></li>
+                <li><a href="https://www.youtube.com/channel/UCA9UVfmxnin_tkdmxx7yhuQ" target="_blank" data-i18n="nav_youtube">YouTube</a></li>
+            </ul>
+            <div class="lang-toggle">
+                <span class="lang-btn" data-lang="en">EN</span>
+                <span class="lang-sep">|</span>
+                <span class="lang-btn active" data-lang="ja">JP</span>
+            </div>
+            <!-- Mobile Menu Toggle (Optional expansion space) -->
+            <div class="mobile-menu-btn">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-inner fade-in-up">
+            <div class="hero-badge" data-i18n="hero_badge">Next-Generation Physics</div>
+            <h1 class="hero-title">
+                <span data-i18n="hero_title_1">空間の幾何学で</span><br>
+                <span class="gradient-text" data-i18n="hero_title_2">宇宙の深淵を解く</span>
+            </h1>
+            <p class="hero-subtitle">
+                <span class="hbr-title">Hyperbrane Relativity (HBR)</span><br>
+                <span data-i18n="hero_sub_1">宇宙を4次元ユークリッド空間における3次元ブレーンとして再定義し、</span><br class="desktop-only">
+                <span data-i18n="hero_sub_2">ブラックホールの特異点や情報パラドックスを根本から解消する幾何学的アプローチ。</span>
+            </p>
+            <div class="hero-actions">
+                <a href="#concept" class="btn btn-primary">
+                    <span class="btn-content" data-i18n="btn_core">理論の核心へ</span>
+                    <span class="btn-glow"></span>
+                </a>
+                <a href="#research" class="btn btn-secondary" data-i18n="btn_read">論文を読む</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Concepts Section -->
+    <section class="concepts" id="concept">
+        <div class="section-header fade-in">
+            <h2 class="section-title" data-i18n="concepts_title">HBR Core Concepts</h2>
+            <p class="section-desc" data-i18n="concepts_desc">純粋な空間幾何学によって、一般相対性理論の最大の謎を解明する4つの柱。</p>
+        </div>
+
+        <div class="cards-grid">
+            <!-- Card 1 -->
+            <div class="glass-card fade-in">
+                <div class="card-glow"></div>
+                <div class="card-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M21 8V16C21 18.7614 18.7614 21 16 21H8C5.23858 21 3 18.7614 3 16V8C3 5.23858 5.23858 3 8 3H16C18.7614 3 21 5.23858 21 8Z"></path>
+                        <path d="M3 12H21"></path>
+                        <path d="M12 3V21"></path>
+                    </svg>
+                </div>
+                <h3 data-i18n="card1_title">4次元ユークリッド空間</h3>
+                <p data-i18n="card1_desc">時間は根源的な次元ではありません。それは私たちの3次元宇宙に直交する第4の空間軸（W軸）に沿った「進行率」として創発します。</p>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="glass-card fade-in" style="transition-delay: 0.1s;">
+                <div class="card-glow"></div>
+                <div class="card-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z"></path>
+                        <path d="M12 8V16"></path>
+                        <path d="M8 12H16"></path>
+                    </svg>
+                </div>
+                <h3 data-i18n="card2_title">ファウンテン機構</h3>
+                <p data-i18n="card2_desc">質量と重力は物質の固有の性質ではなく、高次元バルクから光速で流入するエネルギーに対する反作用として生じる力学です。</p>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="glass-card fade-in" style="transition-delay: 0.2s;">
+                <div class="card-glow"></div>
+                <div class="card-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M9.75 17L9 20L8 21H16L15 20L14.25 17"></path>
+                        <path d="M5 17H19C20.1046 17 21 16.1046 21 15V5C21 3.89543 20.1046 3 19 3H5C3.89543 3 3 3.89543 3 5V15C3 16.1046 3.89543 17 5 17Z"></path>
+                    </svg>
+                </div>
+                <h3 data-i18n="card3_title">特異点の不在</h3>
+                <p data-i18n="card3_desc">エネルギー流が枯渇すると重力という駆動力は消滅します。ブラックホールは単なる「枯渇した泉」であり、特異点や情報パラドックスは存在しません。</p>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="glass-card fade-in" style="transition-delay: 0.3s;">
+                <div class="card-glow"></div>
+                <div class="card-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M12 4L12 20"></path>
+                        <path d="M18 10L12 4L6 10"></path>
+                    </svg>
+                </div>
+                <h3 data-i18n="card4_title">W軸オーバーフロー</h3>
+                <p data-i18n="card4_desc">相対論的ジェットは磁気スピンによるものではなく、エネルギーが3次元ブレーンの構造限界を超え、W軸に沿って溢れ出す純粋な幾何学現象です。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Predictions Section -->
+    <section class="predictions" id="predictions">
+        <div class="section-header fade-in">
+            <h2 class="section-title" data-i18n="pred_title">Observable Predictions</h2>
+            <p class="section-desc" data-i18n="pred_desc">HBR理論が一般相対性理論と異なる、検証可能な定量的予言。</p>
+        </div>
+        <div class="pred-grid">
+            <div class="pred-card fade-in">
+                <div class="pred-label" data-i18n="pred1_label">銀河回転曲線</div>
+                <div class="pred-formula">V²<sub>obs</sub> = V²<sub>bar</sub> + V²<sub>∞</sub> tanh(r/r<sub>g</sub>)</div>
+                <p class="pred-note" data-i18n="pred1_note">SPARC 171銀河、χ²<sub>ν</sub> = 1.29 — ダークマター不要</p>
+            </div>
+            <div class="pred-card fade-in" style="transition-delay:0.1s">
+                <div class="pred-label" data-i18n="pred2_label">ISCO 偏差</div>
+                <div class="pred-formula">r<sub>ISCO</sub>/r<sub>s</sub> = 2.84–3.07</div>
+                <p class="pred-note" data-i18n="pred2_note">GR予測値 3.000との差は次世代X線観測で検証可能</p>
+            </div>
+            <div class="pred-card fade-in" style="transition-delay:0.2s">
+                <div class="pred-label" data-i18n="pred3_label">光子球偏差</div>
+                <div class="pred-formula">r<sub>ph</sub>/r<sub>s</sub> = 1.43–1.54</div>
+                <p class="pred-note" data-i18n="pred3_note">GR予測値 1.500 — Event Horizon Telescope で検証可能</p>
+            </div>
+            <div class="pred-card fade-in" style="transition-delay:0.3s">
+                <div class="pred-label" data-i18n="pred4_label">量子測定 sinc² 偏差</div>
+                <div class="pred-formula">Δκ<sub>FWHM</sub> ≈ 5.57 / L</div>
+                <p class="pred-note" data-i18n="pred4_note">Born則からの幾何学的逸脱。高精度干渉実験で検証可能</p>
+            </div>
+            <div class="pred-card fade-in" style="transition-delay:0.4s">
+                <div class="pred-label" data-i18n="pred5_label">PPN 適合</div>
+                <div class="pred-formula">γ = β = 1 + O(β)</div>
+                <p class="pred-note" data-i18n="pred5_note">カッシーニ探査機制約 |β−1| &lt; 10⁻⁴ を満たす</p>
+            </div>
+            <div class="pred-card fade-in" style="transition-delay:0.5s">
+                <div class="pred-label" data-i18n="pred6_label">Δw ユニバーサルスケール</div>
+                <div class="pred-formula">ℓ<sub>cross</sub> = ℏ / (m·c)</div>
+                <p class="pred-note" data-i18n="pred6_note">力法則と量子測定を統合する単一クロスオーバースケール（V28核心）</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Publications Section -->
+    <section class="research" id="research">
+        <div class="section-header fade-in">
+            <h2 class="section-title" data-i18n="research_title">Research &amp; Publications</h2>
+            <p class="section-desc" data-i18n="research_desc">HBR理論に基づく最新の研究成果と論文</p>
+        </div>
+        <div class="publication-list">
+            <a href="https://doi.org/10.5281/zenodo.20583672" target="_blank" class="pub-item fade-in pub-highlight" id="pub-latest-link">
+                <div class="pub-date" id="pub-latest-year">2026</div>
+                <div class="pub-content">
+                    <div class="pub-category">Master Complete Edition · <span data-i18n="pub_latest_version">V42</span></div>
+                    <h3 data-i18n="pub_latest_title">Hyperbrane Relativity: Master Integration of V40 Universe-Object Layer, V41.4 Density Trichotomy and Aggregate Vortex</h3>
+                    <p data-i18n="pub_latest_desc">Universe-Object層、密度三分類、および集合渦を統合したHBR包括的マスタードキュメント。日英バイリンガル版（英語版 489ページ、日本語版 465ページ）を同梱。</p>
+                    <div class="pub-authors">Yamamoto, Y. · <span id="pub-latest-authors-label">2026-06-08</span></div>
+                </div>
+                <div class="pub-link-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12H19M19 12L12 5M19 12L12 19"></path></svg></div>
+            </a>
+
+            <a href="https://doi.org/10.5281/zenodo.19818953" target="_blank" class="pub-item fade-in" style="transition-delay:0.05s">
+                <div class="pub-date">2026</div>
+                <div class="pub-content">
+                    <div class="pub-category">Master Complete Edition · V27</div>
+                    <h3 data-i18n="pub_v27_title">Hyperbrane Relativity: Complete Master Edition V27</h3>
+                    <p data-i18n="pub_v27_desc">Born則の非循環導出・OCS（観測–接触分離）付録を含む最新マスタードキュメント。CC BY 4.0。</p>
+                    <div class="pub-authors">Yamamoto, Y. · doi:10.5281/zenodo.19818953</div>
+                </div>
+                <div class="pub-link-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12H19M19 12L12 5M19 12L12 19"></path></svg></div>
+            </a>
+
+            <a href="https://doi.org/10.5281/zenodo.18829567" target="_blank" class="pub-item fade-in" style="transition-delay:0.1s">
+                <div class="pub-date">2026</div>
+                <div class="pub-content">
+                    <div class="pub-category">Phase 1 Data Analysis</div>
+                    <h3 data-i18n="pub1_title">Compact Objects Without Singularities</h3>
+                    <p data-i18n="pub1_desc">ハイパーブレーン相対性理論におけるブラックホールとジェットのファウンテンモデル。公開されているX線連星データを用いた統計的解析。</p>
+                    <div class="pub-authors">Yamamoto, Y. · doi:10.5281/zenodo.18829567</div>
+                </div>
+                <div class="pub-link-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12H19M19 12L12 5M19 12L12 19"></path></svg></div>
+            </a>
+
+            <a href="https://jxiv.jst.go.jp/index.php/jxiv/preprint/view/2673" target="_blank" class="pub-item fade-in" style="transition-delay:0.15s">
+                <div class="pub-date">2026</div>
+                <div class="pub-content">
+                    <div class="pub-category">JXiv Preprint · Galaxy Rotation</div>
+                    <h3 data-i18n="pub_sparc_title">Scale Lens Effect: Galaxy Rotation Curves Without Dark Matter</h3>
+                    <p data-i18n="pub_sparc_desc">SPARC 110銀河の回転曲線をスケールレンズ効果で再現。ダークマター不要の幾何学的アプローチ。</p>
+                    <div class="pub-authors">Yamamoto, Y. · JXiv 2026-01-19</div>
+                </div>
+                <div class="pub-link-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12H19M19 12L12 5M19 12L12 19"></path></svg></div>
+            </a>
+
+            <div class="pub-item fade-in" style="transition-delay:0.2s">
+                <div class="pub-date">2026</div>
+                <div class="pub-content">
+                    <div class="pub-category">HBR Letter · Quantum Measurement</div>
+                    <h3 data-i18n="pub_letter_title">Measurement without Collapse: Geometric Resolution</h3>
+                    <p data-i18n="pub_letter_desc">波動関数の収縮を幾何学的に解消。OCS定理によるBorn則の非循環導出。JXiv 投稿済。</p>
+                    <div class="pub-authors">Yamamoto, Y. · JXiv 2026</div>
+                </div>
+                <div class="pub-status" data-i18n="pub_review">Under Review</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="section-header fade-in">
+            <h2 class="section-title" data-i18n="about_title">About the Researcher</h2>
+        </div>
+        <div class="about-inner fade-in">
+            <div class="about-text">
+                <h3 data-i18n="about_name">山本 雄一 / Yuichi Yamamoto</h3>
+                <p class="about-role" data-i18n="about_role">Independent Researcher, Japan</p>
+                <p data-i18n="about_bio">物理学のアウトサイダーとして、4次元ユークリッド空間における3次元ブレーン描像からなるHyperbrane Relativity（HBR）理論を独立して構築。一般相対性理論・量子力学・銀河回転曲線を単一の幾何学的枠組みで統一することを目指している。</p>
+                <div class="about-links">
+                    <a href="https://orcid.org/0009-0004-1610-0687" target="_blank" class="about-link">
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
+                        ORCID: 0009-0004-1610-0687
+                    </a>
+                    <a href="https://jxiv.jst.go.jp/index.php/jxiv/preprint/view/2673" target="_blank" class="about-link">
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                        JXiv Profile
+                    </a>
+                    <a href="https://zenodo.org/search?q=yamamoto+hyperbrane" target="_blank" class="about-link">
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                        Zenodo Records
+                    </a>
+                </div>
+            </div>
+            <div class="about-stats">
+                <div class="stat-item">
+                    <div class="stat-num">5+</div>
+                    <div class="stat-label" data-i18n="stat_papers">公開論文</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-num" data-i18n="stat_pages_num">239</div>
+                    <div class="stat-label" data-i18n="stat_pages">Master V42 ページ数</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-num">171</div>
+                    <div class="stat-label" data-i18n="stat_galaxies">SPARC 解析銀河数</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-num">CC BY</div>
+                    <div class="stat-label" data-i18n="stat_license">オープンアクセス</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <div class="logo">HBR</div>
+                <p data-i18n="footer_inst">Hyperbrane Relativity Theory Research Institute</p>
+                <p style="color:var(--text-tertiary);font-size:0.8rem;margin-top:0.5rem">Yuichi Yamamoto · Independent Researcher, Japan</p>
+            </div>
+            <div class="footer-links">
+                <a href="https://orcid.org/0009-0004-1610-0687" target="_blank" class="external-link">
+                    ORCID: 0009-0004-1610-0687
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                </a>
+                <a href="https://www.youtube.com/channel/UCA9UVfmxnin_tkdmxx7yhuQ" target="_blank" class="external-link">
+                    YouTube Channel
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                </a>
+                <a href="https://zenodo.org/search?q=yamamoto+hyperbrane" target="_blank" class="external-link">
+                    Zenodo Records
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                </a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Yamamoto, Yuichi. All rights reserved. · CC BY 4.0</p>
+        </div>
+    </footer>
+
+    <!-- Translation / Dynamic data -->
+    <script src="translations.js?v=2"></script>
+    <!-- Custom JS -->
+    <script src="script.js?v=7"></script>
+</body>
+</html>
